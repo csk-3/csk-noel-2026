@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSK Design | Christmas 2026</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+    <audio id="musique" src="noel-voix.mp3" preload="auto" loop></audio>
+
+    <main class="container">
+
+        <div class="brand">👑 CSK DESIGN</div>
+
+        <section id="accueil">
+            <p class="subtitle">VOUS SOUHAITEZ</p>
+
+            <div class="decor">🎄 ❄️ 🎁 ❄️ 🎄</div>
+
+            <h1>Joyeux<br><span>Noël</span></h1>
+
+            <p class="message">
+                La magie de Noël commence par un sourire.
+            </p>
+
+            <div class="snowmen">⛄ 🎅 ⛄</div>
+
+            <input
+                type="text"
+                id="nom"
+                placeholder="Entrez votre nom ici..."
+            >
+
+            <button id="boutonVA" onclick="ouvrirSurprise()">
+                DÉCOUVRIR MA SURPRISE ✨
+            </button>
+        </section>
+
+        <section id="surprise" class="hidden">
+
+            <div class="scene">
+                <div class="rideau gauche"></div>
+                <div class="rideau droite"></div>
+
+                <div class="message-final">
+                    <div class="etoile">✨ 🎄 ✨</div>
+
+                    <h2 id="titre"></h2>
+
+                    <p>
+                        Que la magie de Noël remplisse ton cœur
+                        de bonheur, de paix et d'amour.
+                    </p>
+
+                    <div class="sapin">🎄</div>
+
+                    <p class="signature">
+                        Avec les meilleurs vœux de CSK Design 👑
+                    </p>
+
+                    <button onclick="partagerWhatsApp()">
+                        PARTAGER SUR WHATSAPP
+                    </button>
+                </div>
+            </div>
+
+            <button id="son" onclick="gererSon()">
+                🔊 Couper la musique
+            </button>
+
+        </section>
+
+        <footer>
+            Une création signée CSK Design © 2026
+        </footer>
+
+    </main>
+
+    <script src="Script.js"></script>
+
+</body>
+</html>

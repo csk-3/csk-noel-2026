@@ -1,0 +1,229 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(145deg, #061a12, #12452e, #061a12);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+    padding: 30px 20px;
+    border: 1px solid #d5ad58;
+    border-radius: 22px;
+    background: rgba(255,255,255,0.06);
+    box-shadow: 0 0 35px rgba(0,0,0,0.3);
+}
+
+.brand {
+    color: #f3ce78;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.subtitle {
+    color: #f3ce78;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+.decor {
+    font-size: 27px;
+    margin: 20px 0;
+}
+
+h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    color: white;
+}
+
+h1 span {
+    color: #f3ce78;
+    font-style: italic;
+}
+
+.message {
+    margin: 20px 0;
+    color: #e8e8e8;
+    line-height: 1.6;
+}
+
+.snowmen {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #d5ad58;
+    border-radius: 10px;
+    font-size: 16px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #d5ad58;
+    color: #10271b;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.hidden {
+    display: none;
+}
+
+.scene {
+    position: relative;
+    min-height: 390px;
+    overflow: hidden;
+    border: 1px solid #d5ad58;
+    border-radius: 12px;
+    background: radial-gradient(circle, #286344, #071d16);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rideau {
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    width: 50%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        90deg,
+        #650c16,
+        #a51d2c 18px,
+        #650c16 36px
+    );
+    transition: transform 2.5s ease-in-out;
+}
+
+.gauche {
+    left: 0;
+}
+
+.droite {
+    right: 0;
+}
+
+.scene.ouvert .gauche {
+    transform: translateX(-100%);
+}
+
+.scene.ouvert .droite {
+    transform: translateX(100%);
+}
+
+.message-final {
+    width: 100%;
+    padding: 20px;
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 1.5s ease;
+}
+
+.scene.ouvert .message-final {
+    opacity: 1;
+    transform: scale(1);
+    transition-delay: 1.4s;
+}
+
+.message-final h2 {
+    color: #f3ce78;
+    font-size: 30px;
+    margin: 20px 0;
+}
+
+.message-final p {
+    line-height: 1.7;
+}
+
+.etoile {
+    font-size: 30px;
+}
+
+.sapin {
+    font-size: 65px;
+    margin: 20px;
+}
+
+.signature {
+    color: #f3ce78;
+    font-size: 13px;
+}
+
+#son {
+    margin-top: 15px;
+}
+
+footer {
+    margin-top: 30px;
+    font-size: 11px;
+    color: #d5ad58;
+    letter-spacing: 1px;
+}
+
+
+/* ANIMATION DE NOEL */
+
+.flocon {
+    position: fixed;
+    top: -30px;
+    z-index: 10;
+    pointer-events: none;
+    color: white;
+    animation: chute linear forwards;
+    text-shadow: 0 0 8px white;
+}
+
+@keyframes chute {
+    0% {
+        transform: translateY(-10px) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.etoile-lumineuse {
+    animation: scintiller 1.5s infinite alternate;
+}
+
+@keyframes scintiller {
+    from {
+        opacity: 0.4;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1.2);
+        text-shadow: 0 0 15px gold;
+    }
+}
